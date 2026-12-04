@@ -1,28 +1,31 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/swords.svg" alt="AgentScope original crossed-swords emblem" width="112" height="112" />
+  <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/swords.svg" alt="AgentScope original crossed-swords logo" width="128" height="128" />
 
   # AgentScope — Classical Viewer
 
   **A live multi-agent AI playground for exploring agent workflows, visualizing traces, and investigating reliability issues.**
 
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img alt="React 19" src="https://img.shields.io/badge/React_19-149ECA?style=for-the-badge&logo=react&logoColor=white" />
-  <img alt="Vite 6" src="https://img.shields.io/badge/Vite_6-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <br />
+
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />&nbsp;
+  <img alt="React 19" src="https://img.shields.io/badge/React_19-149ECA?style=for-the-badge&logo=react&logoColor=white" />&nbsp;
+  <img alt="Vite 6" src="https://img.shields.io/badge/Vite_6-646CFF?style=for-the-badge&logo=vite&logoColor=white" />&nbsp;
   <img alt="Tailwind CSS 4" src="https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img alt="Express 4" src="https://img.shields.io/badge/Express_4-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <br />
+  <img alt="Express 4" src="https://img.shields.io/badge/Express_4-000000?style=for-the-badge&logo=express&logoColor=white" />&nbsp;
   <img alt="Google Gemini" src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
 
-  <br />
-  <sub>Original crossed-swords mark from Lucide, matching the app's navbar emblem.</sub>
+  <br /><br />
+  <sub>The original crossed-swords emblem, paired with large technology badges.</sub>
 </div>
 
 ---
 
 ## About
 
-AgentScope is a browser-based playground for multi-agent systems. Explore preset scenarios or build a custom swarm, follow agent activity in a synchronized trace view, and use Gemini-powered analysis to investigate potential workflow issues.
+AgentScope is a browser-based playground for multi-agent systems. Explore preset scenarios or build a custom swarm, follow agent activity in a synchronized trace view, and use Gemini-powered analysis to investigate reliability issues.
 
-The interface includes a motion-gradient and animated grid background, glowing gold accents, and an animated crossed-swords emblem. The live simulation can generate agent turns through the server's Gemini integration.
+The app features a motion-gradient and animated grid background, glowing gold accents, and an animated crossed-swords emblem. Live simulations can generate agent turns through the server's Gemini-backed API.
 
 ## Features
 
@@ -35,9 +38,22 @@ The interface includes a motion-gradient and animated grid background, glowing g
 - **JSON trace export** in an OpenTelemetry-inspired structure.
 - **Animated interface details**, including the moving grid, gradient background, and logo glint.
 
-> **README animation note:** GitHub sanitizes scripts and interactive CSS in README files, so the live particle effects belong in the running app rather than embedded README markup. The app itself includes animated background effects; the README keeps the original swords emblem as a large, static image.
+> **README animation note:** GitHub sanitizes scripts and interactive CSS in README files, so particle effects and live interface animations cannot run directly in the README. The animations are part of the running app. To show an animation here, add an animated GIF or video preview to the repository and embed it as an image.
 
 ## Tech stack
+
+<div align="center">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />&nbsp;
+  <img alt="React 19" src="https://img.shields.io/badge/React_19-149ECA?style=for-the-badge&logo=react&logoColor=white" />&nbsp;
+  <img alt="React DOM" src="https://img.shields.io/badge/React_DOM-149ECA?style=for-the-badge&logo=react&logoColor=white" />
+  <br />
+  <img alt="Vite 6" src="https://img.shields.io/badge/Vite_6-646CFF?style=for-the-badge&logo=vite&logoColor=white" />&nbsp;
+  <img alt="Tailwind CSS 4" src="https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />&nbsp;
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <br />
+  <img alt="Express 4" src="https://img.shields.io/badge/Express_4-000000?style=for-the-badge&logo=express&logoColor=white" />&nbsp;
+  <img alt="Google Gemini" src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+</div>
 
 | Area | Technologies |
 | --- | --- |
