@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title description">
+  <title id="title">AgentScope animated banner</title>
+  <desc id="description">An animated gold particle field surrounding the crossed swords AgentScope emblem.</desc>
+  <defs>
+    <radialGradient id="background" cx="50%" cy="50%" r="70%">
+      <stop offset="0" stop-color="#211707"/>
+      <stop offset="1" stop-color="#070706"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff0a6"/>
+      <stop offset="0.45" stop-color="#d6a84b"/>
+      <stop offset="1" stop-color="#8f671f"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="240" rx="24" fill="url(#background)"/>
+  <g fill="#e7bd67">
+    <circle cx="90" cy="45" r="2.4"><animate attributeName="cy" values="45;195;45" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;1;0.2" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="170" cy="180" r="3"><animate attributeName="cx" values="170;210;170" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="260" cy="55" r="2"><animate attributeName="cy" values="55;210;55" dur="10s" repeatCount="indefinite"/></circle>
+    <circle cx="355" cy="190" r="2.6"><animate attributeName="cx" values="355;320;355" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="830" cy="50" r="2.4"><animate attributeName="cy" values="50;185;50" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="930" cy="190" r="3"><animate attributeName="cx" values="930;970;930" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="1030" cy="45" r="2"><animate attributeName="cy" values="45;200;45" dur="11s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="170" r="2.6"><animate attributeName="cx" values="1120;1080;1120" dur="9s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(600 120)" filter="url(#glow)">
+    <g stroke="url(#gold)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M-68-70L68 70M-68-70l10 24M68 70l-24-10"/>
+      <path d="M68-70L-68 70M68-70l-10 24M-68 70l24-10"/>
+    </g>
+  </g>
+  <g fill="#f7df9a" opacity="0.72">
+    <circle cx="450" cy="115" r="2"><animate attributeName="r" values="1;4;1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="750" cy="125" r="2"><animate attributeName="r" values="1;4;1" dur="3.6s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
