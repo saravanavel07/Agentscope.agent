@@ -1,202 +1,129 @@
-# AgentScope Agent
+<div align="center">
+  <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/swords.svg" alt="AgentScope original crossed-swords emblem" width="112" height="112" />
 
-A modern TypeScript-powered multi-agent AI monitoring and debugging workspace for visualizing agent behavior, tracing execution flows, and diagnosing issues in autonomous systems.
+  # AgentScope — Classical Viewer
 
-<p align="center">
+  **A live multi-agent AI playground for exploring agent workflows, visualizing traces, and investigating reliability issues.**
+
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white" />
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img alt="Google AI" src="https://img.shields.io/badge/Google%20AI-Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-</p>
+  <img alt="React 19" src="https://img.shields.io/badge/React_19-149ECA?style=for-the-badge&logo=react&logoColor=white" />
+  <img alt="Vite 6" src="https://img.shields.io/badge/Vite_6-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img alt="Tailwind CSS 4" src="https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img alt="Express 4" src="https://img.shields.io/badge/Express_4-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img alt="Google Gemini" src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
 
+  <br />
+  <sub>Original crossed-swords mark from Lucide, matching the app's navbar emblem.</sub>
+</div>
 
-## Overview
+---
 
-AgentScope Agent is designed to help developers and researchers inspect, reason about, and debug multi-agent systems in real time. It combines a structured dashboard, execution traces, and AI-assisted analysis to identify issues such as recursive loops, schema drift, delegation failures, latency spikes, and prompt ambiguity.
+## About
 
-The project is built for scenarios where multiple AI agents collaborate, delegate, or trigger tool calls, and where fast visibility into agent health is essential.
+AgentScope is a browser-based playground for multi-agent systems. Explore preset scenarios or build a custom swarm, follow agent activity in a synchronized trace view, and use Gemini-powered analysis to investigate potential workflow issues.
 
+The interface includes a motion-gradient and animated grid background, glowing gold accents, and an animated crossed-swords emblem. The live simulation can generate agent turns through the server's Gemini integration.
 
-## Why This Project
+## Features
 
-As agent-based systems become more complex, debugging them becomes increasingly difficult. Traditional logs often do not capture the causal structure of agent interactions, decision chains, or prompt-induced failure patterns.
+- **Agent topology visualization** with 3D, 2D, and dense-grid performance modes.
+- **Scenario presets and custom swarm builder** for exploring agent configurations.
+- **Trace timeline and synchronized log stream** with playback controls.
+- **Gemini-powered meta-debugger** for analyzing traces and suggesting prompt improvements.
+- **Human-oversight controls** for reviewing simulated tool-call intercepts.
+- **Delegation and reliability dashboard** with workflow metrics.
+- **JSON trace export** in an OpenTelemetry-inspired structure.
+- **Animated interface details**, including the moving grid, gradient background, and logo glint.
 
-AgentScope Agent addresses this by providing:
+> **README animation note:** GitHub sanitizes scripts and interactive CSS in README files, so the live particle effects belong in the running app rather than embedded README markup. The app itself includes animated background effects; the README keeps the original swords emblem as a large, static image.
 
-- A visual system overview for multi-agent execution
-- Trace-based monitoring of events and agent states
-- AI-powered root-cause analysis
-- Suggested prompt improvements for affected agents
-- A workflow optimized for troubleshooting and iteration
+## Tech stack
 
+| Area | Technologies |
+| --- | --- |
+| Language | TypeScript |
+| Frontend | React 19, React DOM |
+| Build and development | Vite 6, `tsx`, esbuild |
+| Styling | Tailwind CSS 4, custom CSS animations |
+| Icons and motion | Lucide React, Motion |
+| Backend | Node.js, Express 4 |
+| AI | Google Gemini through `@google/genai` |
 
-## Key Features
+## Getting started
 
-### Real-time monitoring
-- Live visual inspection of agent activity
-- Event timeline tracking
-- Scenario-driven debugging workflow
-
-### AI meta-debugger
-- Analyzes agent traces using Gemini-backed reasoning
-- Detects recurring failure modes
-- Suggests targeted fixes and updated prompts
-
-### Agent execution simulation
-- Run simulated agent steps
-- Inspect incoming messages, tool usage, and responses
-- Observe delegation and error handling behavior
-
-### Telemetry export
-- Export trace data in JSON format
-- Useful for analysis, documentation, and external observability pipelines
-
-### Developer-friendly setup
-- Vite + React frontend
-- Express server for backend APIs
-- TypeScript-first source layout
-
-
-## Architecture
-
-This project uses a lightweight full-stack architecture:
-
-- Frontend: React + TypeScript + Vite
-- Backend: Express server
-- AI integration: Google Gemini via `@google/genai`
-- Runtime: Node.js
-
-The server exposes API endpoints for:
-
-- health checks
-- agent debugging analysis
-- simulated agent step execution
-- telemetry export
-
-The frontend consumes these APIs to render the interactive debugging experience.
-
-
-## Project Structure
-
-```text
-Agentscope.agent/
-├── src/                     # Frontend application source
-├── index.html              # Vite entry HTML
-├── server.ts               # Express + AI API server
-├── metadata.json           # App metadata
-├── package.json            # Scripts and dependencies
-├── tsconfig.json           # TypeScript configuration
-├── vite.config.ts          # Vite configuration
-├── README.md               # Project documentation
-├── .gitignore              # Git ignore rules
-└── dist/                   # Build output (generated)
-```
-
-
-## Prerequisites
-
-Before running the project, ensure you have:
+### Requirements
 
 - Node.js 18 or later
-- npm or pnpm
-- A valid Google Gemini API key
+- npm
+- A Google Gemini API key for AI-powered analysis and live agent turns
 
-
-## Quick Start
-
-### 1. Clone the repository
+### Install and run
 
 ```bash
 git clone https://github.com/saravanavel07/Agentscope.agent.git
 cd Agentscope.agent
-```
-
-### 2. Install dependencies
-
-```bash
 npm install
 ```
 
-### 3. Configure environment variables
-
-Create a `.env` file in the project root and add your Gemini key:
+Create a `.env` file in the project root and add your API key:
 
 ```env
 GEMINI_API_KEY=your_api_key_here
 ```
 
-### 4. Start the development server
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-The application is served locally via the Express + Vite setup.
+The Express/Vite development server listens on port `3000`. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
+## Available scripts
 
-## Available Scripts
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Run the Express server with Vite development middleware. |
+| `npm run build` | Build the frontend and bundle the server. |
+| `npm run start` | Start the production server from `dist/server.cjs`. |
+| `npm run preview` | Preview the Vite production build. |
+| `npm run lint` | Run the TypeScript compiler without emitting files. |
+| `npm run clean` | Remove generated build output. |
 
-```bash
-npm run dev      # Start the development server
-npm run build    # Build the production bundle
-npm run start    # Start the built server
-npm run preview  # Preview the Vite build
-npm run lint     # Type-check the project
+## API overview
+
+The Express server provides:
+
+- `GET /api/health` — backend health check.
+- `POST /api/debugger/analyze` — analyze a scenario and its trace with Gemini.
+- `POST /api/agent/run-step` — generate a simulated agent turn with Gemini.
+- `POST /api/telemetry/export` — download a JSON trace export.
+
+Set `GEMINI_API_KEY` in the server environment before using the Gemini-backed routes. Keep the key private; do not commit `.env` files or API credentials.
+
+## Project layout
+
+```text
+.
+├── src/
+│   ├── components/       # UI, visualization, dashboards, and controls
+│   ├── data/             # Preset scenarios
+│   ├── App.tsx           # Application views and simulation state
+│   ├── index.css         # Theme and animated background styles
+│   └── main.tsx          # React entry point
+├── index.html
+├── server.ts             # Express API and Vite integration
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
 ```
-
-
-## Environment Notes
-
-The backend uses the `GEMINI_API_KEY` environment variable to initialize the Google GenAI client. If the key is missing, the API endpoints that rely on Gemini analysis will fail with a configuration error.
-
-In a production deployment, store this key securely using environment management or secret configuration rather than committing it into source control.
-
-
-## Usage Workflow
-
-1. Launch the application.
-2. Configure or load a multi-agent scenario.
-3. Review the live trace and event timeline.
-4. Inspect agent behavior, delegation flow, and error severity.
-5. Use the AI meta-debugger to identify likely root causes.
-6. Apply suggested prompt updates or fix recommendations.
-7. Export telemetry for deeper analysis or reporting.
-
-
-## Supported Debugging Scenarios
-
-The system is designed for issues such as:
-
-- Recursive reasoning loops
-- Prompt ambiguity or weak role definitions
-- Schema mismatches between agents
-- Delegation deadlocks
-- Latency spikes or performance bottlenecks
-
 
 ## Contributing
 
-Contributions are welcome. To contribute:
-
-```bash
-git checkout -b feature/your-feature
-git commit -m "Add your feature"
-git push origin feature/your-feature
-```
-
-Then open a pull request with a clear description of the change and its impact.
-
-
-## Support
-
-For issues, feature requests, or feedback, use the repository's GitHub issue tracker or discussions page.
-
-
-## Notes
-
-This project is a focused tool for research, testing, and debugging agentic workflows. It is best suited for development and experimentation environments where multi-agent behavior must be inspected carefully.
+Contributions and suggestions are welcome. Open an issue to report a problem or propose an improvement, or submit a pull request with a concise description of the change.
 
 ---
 
-Built for debugging agent systems with clarity, visibility, and AI-assisted reasoning.
+<div align="center">
+  <sub>Built for clearer visibility into multi-agent workflows.</sub>
+</div>
