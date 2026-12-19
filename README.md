@@ -7,14 +7,15 @@
 
   <br />
 
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img alt="React 19" src="https://img.shields.io/badge/React_19-149ECA?style=for-the-badge&logo=react&logoColor=white" />
-  <img alt="Vite 6" src="https://img.shields.io/badge/Vite_6-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img alt="Tailwind CSS 4" src="https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img alt="TypeScript" title="TypeScript" src="https://cdn.simpleicons.org/typescript/3178C6" height="72" />
+  <img alt="React" title="React 19" src="https://cdn.simpleicons.org/react/149ECA" height="72" />
+  <img alt="Vite" title="Vite 6" src="https://cdn.simpleicons.org/vite/646CFF" height="72" />
+  <img alt="Tailwind CSS" title="Tailwind CSS 4" src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="72" />
+  &nbsp;&nbsp;
+  <img alt="Node.js" title="Node.js" src="https://cdn.simpleicons.org/nodedotjs/339933" height="72" />
+  <img alt="Express" title="Express 4" src="https://cdn.simpleicons.org/express/000000" height="72" />
+  <img alt="Google Gemini" title="Google Gemini" src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="72" />
   <br />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img alt="Express 4" src="https://img.shields.io/badge/Express_4-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img alt="Google Gemini" src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
 </div>
 
 ---
@@ -41,16 +42,15 @@ The interface includes a motion-gradient and animated grid background, glowing g
 ## Tech stack
 
 <div align="center">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img alt="React 19" src="https://img.shields.io/badge/React_19-149ECA?style=for-the-badge&logo=react&logoColor=white" />
-  <img alt="React DOM" src="https://img.shields.io/badge/React_DOM-149ECA?style=for-the-badge&logo=react&logoColor=white" />
+  <img alt="TypeScript" title="TypeScript" src="https://cdn.simpleicons.org/typescript/3178C6" height="96" />
+  <img alt="React" title="React 19" src="https://cdn.simpleicons.org/react/149ECA" height="96" />
+  <img alt="Vite" title="Vite 6" src="https://cdn.simpleicons.org/vite/646CFF" height="96" />
+  <img alt="Tailwind CSS" title="Tailwind CSS 4" src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="96" />
   <br />
-  <img alt="Vite 6" src="https://img.shields.io/badge/Vite_6-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img alt="Tailwind CSS 4" src="https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img alt="Node.js" title="Node.js" src="https://cdn.simpleicons.org/nodedotjs/339933" height="96" />
+  <img alt="Express" title="Express 4" src="https://cdn.simpleicons.org/express/000000" height="96" />
+  <img alt="Google Gemini" title="Google Gemini" src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="96" />
   <br />
-  <img alt="Express 4" src="https://img.shields.io/badge/Express_4-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img alt="Google Gemini" src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
 </div>
 
 | Area | Technologies |
