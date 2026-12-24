@@ -47,6 +47,7 @@ export const VisualizationCanvas: React.FC<VisualizationCanvasProps> = ({
   const [isDragging, setIsDragging] = useState(false);
   const [dragStart, setDragStart] = useState({ x: 0, y: 0 });
   const [hoveredAgentId, setHoveredAgentId] = useState<string | null>(null);
+  const [isAutoRotating, setIsAutoRotating] = useState(true);
 
   // Performance tracking
   const frameCountRef = useRef(0);
@@ -85,6 +86,10 @@ export const VisualizationCanvas: React.FC<VisualizationCanvasProps> = ({
 
       const centerX = width / 2 + pan.x;
       const centerY = height / 2 + pan.y;
+      const liveRotationY =
+        vizTier === 'TIER_1_3D_HYPER' && isAutoRotating
+          ? rotation.y + time * 0.00008
+          : rotation.y;
 
       // Draw Grid Background & Golden Concentric Orbit Rings
       ctx.strokeStyle = vizTier === 'TIER_1_3D_HYPER' ? 'rgba(245, 158, 11, 0.25)' : 'rgba(245, 158, 11, 0.15)';
@@ -107,13 +112,39 @@ export const VisualizationCanvas: React.FC<VisualizationCanvasProps> = ({
         }
       } else {
         // Concentric orbit rings in 3D metallic gold
-        ctx.beginPath();
-        ctx.ellipse(centerX, centerY, 200 * zoom, 120 * zoom * Math.cos(rotation.x), 0, 0, Math.PI * 2);
-        ctx.stroke();
+        [200, 320].forEach((radius, ringIndex) => {
+          ctx.save();
+          ctx.translate(centerX, centerY);
+          ctx.rotate(liveRotationY * (ringIndex === 0 ? 0.35 : -0.2));
+          ctx.beginPath();
+          ctx.ellipse(0, 0, radius * zoom, radius * 0.55 * zoom * Math.cos(rotation.x), 0, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.restore();
 
-        ctx.beginPath();
-        ctx.ellipse(centerX, centerY, 320 * zoom, 180 * zoom * Math.cos(rotation.x), 0, 0, Math.PI * 2);
-        ctx.stroke();
+          const particleAngle = time * (ringIndex === 0 ? 0.0007 : -0.00045) + ringIndex * Math.PI;
+          const particleX = centerX + Math.cos(particleAngle) * radius * zoom;
+          const particleY = centerY + Math.sin(particleAngle) * radius * 0.55 * zoom * Math.cos(rotation.x);
+          ctx.beginPath();
+          ctx.arc(particleX, particleY, 2.5, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(253, 230, 138, 0.9)';
+          ctx.shadowColor = '#f59e0b';
+          ctx.shadowBlur = 10;
+          ctx.fill();
+          ctx.shadowBlur = 0;
+        });
+
+        // Low-density star field gives the 3D spatial projection visual depth.
+        for (let i = 0; i < 38; i++) {
+          const seedX = (i * 97.31) % 100;
+          const seedY = (i * 57.17) % 100;
+          const starX = (seedX / 100) * width;
+          const starY = (seedY / 100) * height;
+          const shimmer = 0.25 + (Math.sin(time * 0.0015 + i) + 1) * 0.18;
+          ctx.beginPath();
+          ctx.arc(starX, starY, 0.7 + (i % 3) * 0.25, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(251, 191, 36, ${shimmer})`;
+          ctx.fill();
+        }
       }
 
       // Helper function for 3D -> 2D projection
@@ -124,7 +155,7 @@ export const VisualizationCanvas: React.FC<VisualizationCanvasProps> = ({
 
         // Apply rotation matrices
         const cosY = Math.cos(rotation.y);
-        const sinY = Math.sin(rotation.y);
+        const sinY = Math.sin(liveRotationY);
         const cosX = Math.cos(rotation.x);
         const sinX = Math.sin(rotation.x);
 
@@ -309,7 +340,7 @@ export const VisualizationCanvas: React.FC<VisualizationCanvasProps> = ({
     return () => {
       cancelAnimationFrame(animationFrameId);
     };
-  }, [agents, edges, vizTier, selectedAgentId, hoveredAgentId, rotation, zoom, pan, stepProgress, onFpsUpdate]);
+  }, [agents, edges, vizTier, selectedAgentId, hoveredAgentId, isAutoRotating, rotation, zoom, pan, stepProgress, onFpsUpdate]);
 
   // Mouse Interactivity handlers
   const handleMouseDown = (e: React.MouseEvent) => {
@@ -416,6 +447,18 @@ export const VisualizationCanvas: React.FC<VisualizationCanvasProps> = ({
 
         {/* Orbit Control Buttons */}
         <div className="flex items-center gap-1.5 pointer-events-auto bg-slate-900/90 backdrop-blur-md p-1 rounded-xl border border-slate-800">
+          <button
+            id="btn-toggle-auto-rotate"
+            onClick={() => setIsAutoRotating((enabled) => !enabled)}
+            className={`px-2 py-1.5 rounded-lg transition text-[10px] font-mono uppercase ${
+              isAutoRotating
+                ? 'bg-amber-500/20 text-amber-300 border border-amber-500/40'
+                : 'hover:bg-slate-800 text-slate-400 border border-transparent'
+            }`}
+            title="Toggle automatic 3D orbit"
+          >
+            Auto Orbit
+          </button>
           <button
             id="btn-zoom-in"
             onClick={() => setZoom((z) => Math.min(2.5, z + 0.2))}

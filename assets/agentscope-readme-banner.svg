@@ -17,6 +17,10 @@
     </filter>
   </defs>
   <rect width="1200" height="240" rx="24" fill="url(#background)"/>
+  <g opacity="0.4" stroke="#a47a32" stroke-width="1">
+    <path d="M70 120 C220 20 380 220 540 120 S860 20 1130 120"/>
+    <path d="M90 185 C260 70 420 210 610 105 S870 210 1110 70"/>
+  </g>
   <g fill="#e7bd67">
     <circle cx="90" cy="45" r="2.4"><animate attributeName="cy" values="45;195;45" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;1;0.2" dur="8s" repeatCount="indefinite"/></circle>
     <circle cx="170" cy="180" r="3"><animate attributeName="cx" values="170;210;170" dur="7s" repeatCount="indefinite"/></circle>

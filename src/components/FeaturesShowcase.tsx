@@ -18,7 +18,7 @@ export const FeaturesShowcase: React.FC = () => {
       icon: Layers,
       title: '3D Spatial Swarm Topology',
       description:
-        'Interactive Three.js particle canvas depicting agent communication meshes, real-time message streams, and active call links with golden orbital trajectories.',
+        'Interactive canvas-based 3D projection depicting agent communication meshes, live packet streams, depth-scaled nodes, and continuously rotating golden orbital trajectories.',
       tag: 'Spatial Telemetry',
     },
     {
