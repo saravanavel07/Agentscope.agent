@@ -33,6 +33,7 @@ Use it to:
 
 The application includes continuous visual motion:
 
+- **3D technology showcase** — large illuminated technology icons sit inside floating, perspective-tilted cards, with a reduced-motion mode for accessibility.
 - **3D spatial swarm orbit** — nodes, edges, depth scaling, orbit rings, and packet particles animate on an HTML5 canvas.
 - **Automatic camera rotation** — the topology can orbit continuously, with drag, pan, zoom, and reset controls.
 - **Communication packet flow** — moving gold and red particles travel across active agent links.
@@ -71,6 +72,7 @@ The visualization automatically lowers complexity when FPS falls below the 3D th
 
 | Feature | Details |
 | --- | --- |
+| Animated tech stack | Large icon cards with 3D perspective motion for the core application technologies |
 | Swarm topology | 3D, 2D, and dense-grid views with agent roles, statuses, and communication edges |
 | Scenario presets | Ready-made research, deployment, trading, support, and custom test scenarios |
 | Custom swarm builder | Add agents and configure topology behavior for experimentation |
@@ -88,7 +90,7 @@ The visualization automatically lowers complexity when FPS falls below the 3D th
 | --- | --- |
 | Language | TypeScript |
 | Frontend | React 19, React DOM |
-| Rendering | HTML5 Canvas, React state, CSS animation, Motion |
+| Rendering | HTML5 Canvas, React state, CSS 3D animation, Motion |
 | Styling | Tailwind CSS 4, custom gold/obsidian theme |
 | Icons | Lucide React |
 | Build | Vite 6, esbuild |
@@ -188,6 +190,7 @@ Trace Timeline -------> Synchronized CLI Stream
 │   ├── components/
 │   │   ├── HeroBanner.tsx
 │   │   ├── FeaturesShowcase.tsx
+│   │   ├── TechStackShowcase.tsx
 │   │   ├── VisualizationCanvas.tsx
 │   │   ├── SynchronizedCLILogStream.tsx
 │   │   ├── TimelineController.tsx

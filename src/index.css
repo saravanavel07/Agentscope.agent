@@ -96,6 +96,77 @@
   animation: swordPulseGlint 3s ease-in-out infinite;
 }
 
+.tech-stack-grid {
+  background-image:
+    linear-gradient(rgba(245, 158, 11, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 158, 11, 0.045) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%);
+}
+
+.tech-stack-card {
+  transform: perspective(1000px) rotateX(1deg) rotateY(-1deg);
+  transform-style: preserve-3d;
+  animation: tech-card-float 7s ease-in-out infinite;
+  animation-delay: calc(var(--card-index, 0) * -0.55s);
+  transition:
+    transform 350ms ease,
+    border-color 350ms ease,
+    box-shadow 350ms ease;
+}
+
+.tech-stack-card:hover {
+  animation: none;
+  transform: perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(-8px) scale(1.025);
+  border-color: rgba(245, 158, 11, 0.55);
+  box-shadow: 0 24px 60px rgba(245, 158, 11, 0.12);
+}
+
+.tech-stack-icon {
+  transform: translateZ(24px);
+  animation: tech-icon-float 4s ease-in-out infinite;
+  animation-delay: calc(var(--card-index, 0) * -0.35s);
+}
+
+.tech-stack-card-glow {
+  transition: opacity 350ms ease, transform 350ms ease;
+}
+
+.tech-stack-card:hover .tech-stack-card-glow {
+  transform: scale(1.45);
+  opacity: 1;
+}
+
+@keyframes tech-card-float {
+  0%, 100% {
+    transform: perspective(1000px) translateY(0) rotateX(1deg) rotateY(-1deg);
+  }
+  50% {
+    transform: perspective(1000px) translateY(-5px) rotateX(-1deg) rotateY(1deg);
+  }
+}
+
+@keyframes tech-icon-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 24px) rotateY(-5deg);
+  }
+  50% {
+    transform: translate3d(0, -5px, 30px) rotateY(5deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-stack-card,
+  .tech-stack-icon {
+    animation: none;
+    transition: none;
+  }
+
+  .tech-stack-card:hover {
+    transform: none;
+  }
+}
+
 /* Custom regal scrollbars */
 ::-webkit-scrollbar {
   width: 6px;

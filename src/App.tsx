@@ -38,6 +38,7 @@ import { TimelineController } from './components/TimelineController';
 
 import { HeroBanner } from './components/HeroBanner';
 import { FeaturesShowcase } from './components/FeaturesShowcase';
+import { TechStackShowcase } from './components/TechStackShowcase';
 import { ImpactHighlights } from './components/ImpactHighlights';
 import { GoldenFooter } from './components/GoldenFooter';
 import { SwarmTroubleshootingColumn } from './components/SwarmTroubleshootingColumn';
@@ -421,6 +422,9 @@ export default function App() {
 
             {/* Features Showcase Section */}
             <FeaturesShowcase />
+
+            {/* Animated technology stack */}
+            <TechStackShowcase />
 
             {/* Interactive 3D Topology Playground Section */}
             <div ref={demoSectionRef} id="interactive-3d-demo-container" className="p-4 bg-[#0e1017] border-b border-amber-500/20 space-y-3">
